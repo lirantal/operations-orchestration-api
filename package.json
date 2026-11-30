@@ -1,6 +1,6 @@
 {
   "name": "operations-orchestration-api",
-  "version": "0.0.0-development",
+  "version": "2.1.4",
   "description": "HPE's Operations Orchestration (OO) client API module for NodeJS",
   "main": "./lib/main.js",
   "scripts": {

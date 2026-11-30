@@ -32,6 +32,10 @@ jobs:
         run: yarn install --frozen-lockfile --ignore-engines
       - name: build project
         run: yarn run build
+      - name: Validate release version
+        run: >-
+          node -e "if (require('./package.json').version === '0.0.0-development')
+          throw new Error('Restore the last published npm version before running Changesets')"
       - name: Create Release Pull Request or Publish to npm
         uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.9.0
         with:

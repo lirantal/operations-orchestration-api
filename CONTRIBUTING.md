@@ -92,3 +92,10 @@ While this repository uses Yarn Classic, keep Changesets CLI on v2,
 `@changesets/changelog-github` below v1, and `changesets/action` on v1.
 CLI v3 does not support Yarn Classic. Dependabot excludes these incompatible
 versions until a package-manager migration is completed.
+
+## Changesets version baseline
+
+The package version is aligned with the last published npm release (2.1.4).
+Keep that baseline before applying a Changeset; `0.0.0-development` is a
+semantic-release placeholder and must not be published by Changesets.
+The release workflow rejects that placeholder before running the action.
